@@ -1,0 +1,53 @@
+name: app_interactiva
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  # 🎯 CORRECCIÓN CRÍTICA: Se cambia ^3.9.2 por una versión estable y segura de Dart 3.x.
+  # Esto resuelve el problema de 'sealed class' y el error de 'flutter_native_splash:bin'.
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_bloc: ^9.1.1
+  icons_launcher: "3.0.3"
+  
+  # ✅ Ya tenías 'equatable' en el lugar correcto.
+  equatable: ^2.0.5 
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  flutter_native_splash: ^2.4.7
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/
+
+icons_launcher:
+  image_path: "assets/Seguridad.png"
+  platforms:
+    android:
+      enable: true
+    ios:
+      enable: true
+
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/Seguridad.png
+  
+  android_12:
+    image: assets/Seguridad.png
+    color: "#ffffff"
